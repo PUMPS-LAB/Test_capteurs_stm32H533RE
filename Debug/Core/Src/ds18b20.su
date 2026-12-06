@@ -1,0 +1,13 @@
+../Core/Src/ds18b20.c:8:13:delay_us	24	static
+../Core/Src/ds18b20.c:15:13:line_low	8	static
+../Core/Src/ds18b20.c:16:13:line_release	8	static
+../Core/Src/ds18b20.c:17:16:line_read	8	static
+../Core/Src/ds18b20.c:19:6:DS18B20_Init	32	static
+../Core/Src/ds18b20.c:37:16:ow_reset	24	static,ignoring_inline_asm
+../Core/Src/ds18b20.c:51:13:ow_write_bit	32	static,ignoring_inline_asm
+../Core/Src/ds18b20.c:62:16:ow_read_bit	24	static,ignoring_inline_asm
+../Core/Src/ds18b20.c:76:13:ow_write_byte	24	static
+../Core/Src/ds18b20.c:81:16:ow_read_byte	16	static
+../Core/Src/ds18b20.c:88:16:crc8	32	static
+../Core/Src/ds18b20.c:103:19:DS18B20_StartConversion	8	static
+../Core/Src/ds18b20.c:111:19:DS18B20_ReadTemp	32	static

@@ -1,0 +1,5 @@
+../Core/Src/lsm6ds3.c:5:26:reg_read	40	static
+../Core/Src/lsm6ds3.c:11:26:reg_write	32	static
+../Core/Src/lsm6ds3.c:17:19:LSM6DS3_Init	32	static
+../Core/Src/lsm6ds3.c:55:19:LSM6DS3_DataReady	24	static
+../Core/Src/lsm6ds3.c:63:19:LSM6DS3_ReadAccel	24	static
